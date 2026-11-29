@@ -691,9 +691,10 @@ html[lang="fa"] .hero-title {
 /* ---------- فرم ---------- */
 
 .form-panel {
-  background-color: var(--color-paper);
-  border: 3px solid var(--color-ink);
-  padding: clamp(20px, 2.4vw, 30px);
+  background-color: var(--color-paper-2);
+  border: 0;
+  border-radius: 12px;
+  padding: clamp(24px, 3vw, 40px);
 }
 
 .field {
@@ -1184,9 +1185,7 @@ img {
 
 @media (max-width: 639px) {
   .form-panel {
-    border: 0;
-    padding: 0;
-    background-color: transparent;
+    padding: 20px;
   }
 
 
