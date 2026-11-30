@@ -130,6 +130,7 @@ LANGUAGE_CODE = "en"
 LANGUAGES = [("en", "English"), ("fa", "فارسی")]
 USE_I18N = True
 USE_TZ = True
+FORMS_URLFIELD_ASSUME_HTTPS = True
 TIME_ZONE = "Asia/Tehran"
 
 # --- فایل‌ها -------------------------------------------------------------

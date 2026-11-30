@@ -43,7 +43,11 @@
                     .then(function (res) {
                       if (!res.url) return;
                       var range = quill.getSelection(true);
-                      quill.insertEmbed(range.index, "image", res.url, "user");
+                      var html = '<img src="' + res.url + '"';
+                      if (res.width) html += ' width="' + res.width + '"';
+                      if (res.height) html += ' height="' + res.height + '"';
+                      html += ' alt="">';
+                      quill.clipboard.dangerouslyPasteHTML(range.index, html, "user");
                       quill.setSelection(range.index + 1, 0);
                     })
                     .catch(function () {});

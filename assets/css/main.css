@@ -57,7 +57,7 @@
   --gutter: clamp(20px, 4vw, 56px);
   --max-width: 1480px;
 
-  --t-meta: 0.8125rem;
+  --t-meta: 0.8125rem;  /* متن خواندنی: 13px */
   --t-small: 0.9375rem;
   --t-body: 1.0625rem;
   --t-lead: 1.25rem;
@@ -375,7 +375,7 @@ html[dir="rtl"] .primary-nav a::after {
   align-items: center;
   justify-content: center;
   min-width: 38px;
-  min-height: 34px;
+  min-height: 44px;
   padding-inline: 7px;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -946,7 +946,7 @@ html[lang="fa"] .hero-title {
 }
 
 .footer-title {
-  font-size: var(--t-meta);
+  font-size: 0.8125rem;
   color: color-mix(in srgb, var(--color-paper) 65%, transparent);
   margin-block-end: 12px;
 }
@@ -957,9 +957,12 @@ html[lang="fa"] .hero-title {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--color-paper);
   text-decoration: none;
-  font-size: var(--t-small);
+  font-size: 0.8125rem;
 }
 
 .footer-links a:hover {
@@ -967,6 +970,7 @@ html[lang="fa"] .hero-title {
 }
 
 .footer-bottom {
+  font-size: 0.8125rem;
   display: flex;
   flex-wrap: wrap;
   gap: 10px 24px;
@@ -1485,8 +1489,8 @@ html[lang="fa"] .service-row__title {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -1912,7 +1916,7 @@ html[lang="fa"] .prose-temakar {
 }
 
 .footer-title {
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   margin-block-end: 8px;
 }
 
@@ -1929,8 +1933,8 @@ html[lang="fa"] .prose-temakar {
 }
 
 .footer-bottom {
+  font-size: 0.8125rem;
   margin-block-start: 22px;
-  font-size: 0.76rem;
 }
 
 /* ---------- همکاران و تأمین‌کنندگان ---------- */
@@ -2478,9 +2482,9 @@ html[dir="ltr"] .hero-media__shade {
 }
 
 .request__actions .btn {
-  min-height: 34px;
+  min-height: 44px;
   padding-inline: 14px;
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
 }
 
 @media (max-width: 899px) {
@@ -2979,6 +2983,7 @@ html[data-theme="dark"] .panel--blue {
 }
 
 .map-preview__label {
+  font-size: 0.8125rem;
   position: absolute;
   inset-inline-start: 12px;
   inset-block-end: 12px;
@@ -2986,11 +2991,11 @@ html[data-theme="dark"] .panel--blue {
   border-radius: 6px;
   background-color: var(--color-ink);
   color: var(--color-paper);
-  font-size: 0.78rem;
   font-weight: 600;
 }
 
 .map-preview:hover .map-preview__label {
+  font-size: 0.8125rem;
   background-color: var(--color-accent);
 }
 
@@ -3525,7 +3530,7 @@ html, body { overflow-x: clip !important; }
 
 .menu-group__label {
   margin: 0 0 8px;
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   color: var(--color-sky);
   letter-spacing: 0.02em;
