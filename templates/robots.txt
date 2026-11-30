@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /admin/
+Disallow: /manage/
 Allow: /
 
 Sitemap: {{ site_url }}/sitemap.xml
