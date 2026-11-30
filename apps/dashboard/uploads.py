@@ -27,6 +27,16 @@ def upload_inline_image(request):
     if upload.size > 4 * 1024 * 1024:
         return JsonResponse({"error": "size"}, status=400)
 
+    # فقط تصویر واقعی پذیرفته میشود؛ فایل جعلی نباید causa 500 شود
+    from PIL import Image, UnidentifiedImageError
+
+    upload.seek(0)
+    try:
+        Image.open(upload).verify()
+    except (UnidentifiedImageError, OSError, ValueError):
+        return JsonResponse({"error": "invalid image"}, status=400)
+    upload.seek(0)
+
     optimized, (width, height) = optimize_image(upload)
     import re
 

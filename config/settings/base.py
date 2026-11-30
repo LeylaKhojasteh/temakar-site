@@ -38,7 +38,7 @@ def env_list(name: str, default: str = "") -> list[str]:
 
 # --- پایه ---------------------------------------------------------------
 
-SECRET_KEY = env("DJANGO_SECRET_KEY", "dev-only-insecure-key-change-me")
+SECRET_KEY = env("DJANGO_SECRET_KEY")
 DEBUG = False
 ALLOWED_HOSTS: list[str] = []
 
