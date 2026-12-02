@@ -143,19 +143,9 @@ html[lang="fa"] body {
   color: var(--color-ink);
 }
 
-.panel--ink {
-  background-color: var(--color-ink);
-  color: var(--color-paper);
-}
-
 .panel--navy {
   background-color: var(--color-navy);
   color: var(--color-paper);
-}
-
-
-.panel--tight {
-  padding-block: clamp(44px, 5.5vw, 84px);
 }
 
 .h2 {
@@ -182,34 +172,8 @@ html[lang="fa"] .lead {
   line-height: 1.75;
 }
 
-.text-meta {
-  font-size: var(--t-meta);
-  color: var(--color-ink-3);
-}
-
 .text-small {
   font-size: var(--t-small);
-}
-
-.on-dark .text-meta,
-.panel--ink .text-meta,
-.panel--navy .text-meta,
-.panel--blue .text-meta {
-  color: color-mix(in srgb, var(--color-paper) 70%, transparent);
-}
-
-.statement {
-  font-family: var(--font-display);
-  font-weight: 500;
-  font-size: var(--t-statement);
-  line-height: 1.45;
-  letter-spacing: -0.01em;
-  max-width: 34ch;
-}
-
-html[lang="fa"] .statement {
-  line-height: 1.75;
-  letter-spacing: 0;
 }
 
 /* ---------- دکمه‌ها: یک اندازه، یک شکل ---------- */
@@ -593,24 +557,6 @@ html[lang="fa"] .hero-title {
 
 }
 
-/* ---------- نوار کوتاه دربارهٔ ما ---------- */
-
-.about-strip {
-  display: grid;
-  gap: clamp(24px, 4vw, 56px);
-  align-items: end;
-}
-
-/* ---------- تصویرها ---------- */
-
-.band-image {
-  width: 100%;
-  aspect-ratio: 21 / 9;
-  object-fit: cover;
-  display: block;
-  background-color: var(--color-paper-2);
-}
-
 /* ---------- متن مقاله‌ای ---------- */
 
 .prose-temakar {
@@ -659,33 +605,11 @@ html[lang="fa"] .hero-title {
   color: var(--color-ink-2);
 }
 
-/* ---------- جزئیات خدمت ---------- */
-
-.detail-grid {
-  display: grid;
-  gap: 40px;
-}
-
 .detail-aside {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 18px;
-}
-
-@media (min-width: 900px) {
-  .detail-grid {
-    grid-template-columns: minmax(0, 8fr) minmax(0, 3fr);
-    gap: 80px;
-    align-items: start;
-  }
-
-
-
-
-
-
-
 }
 
 /* ---------- فرم ---------- */
@@ -1054,13 +978,6 @@ img {
   font-size: 13px;
 }
 
-.empty-state {
-  padding: clamp(24px, 4vw, 40px);
-  background-color: var(--color-paper);
-  font-size: var(--t-body);
-  color: var(--color-ink-2);
-}
-
 /* ---------- مسیر صفحه ---------- */
 
 .breadcrumb {
@@ -1168,14 +1085,6 @@ img {
 
 
 
-}
-
-/* ---------- کارت تصویری خدمت ---------- */
-
-.service-cards {
-  display: grid;
-  gap: clamp(18px, 2.4vw, 28px);
-  grid-template-columns: 1fr;
 }
 
 .detail-aside {
@@ -1337,52 +1246,9 @@ html[lang="fa"] .page-lead {
 
 }
 
-.service-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: clamp(18px, 3vw, 36px);
-  padding-block: clamp(16px, 2vw, 26px);
-  color: inherit;
-  text-decoration: none;
-}
-
-.service-row__title {
-  order: 1;
-}
-
-.service-row__logo {
-  order: 2;
-  display: flex;
-  flex: 0 0 auto;
-}
-
-.service-row__title {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: clamp(0.68rem, 1.2vw, 0.95rem);
-  line-height: 1.35;
-  letter-spacing: -0.005em;
-}
-
-html[lang="fa"] .service-row__title {
-  line-height: 1.45;
-  letter-spacing: 0;
-}
-
-.service-row:hover .service-row__title,
-.service-row:focus-visible .service-row__title {
-  color: var(--color-accent);
-}
-
 .service-row:hover .service-logo,
 .service-row:focus-visible .service-logo {
   color: var(--color-accent);
-}
-
-.panel--ink .service-row:hover .service-row__title,
-.panel--ink .service-row:focus-visible .service-row__title {
-  color: var(--color-sky);
 }
 
 .panel--ink .service-row:hover .service-logo,
@@ -1573,18 +1439,6 @@ html[lang="fa"] .service-row__title {
   margin-block-start: 2px;
 }
 
-
-
-
-
-/* ---------- بخش پرسش، جدا از فوتر ---------- */
-
-.question-band {
-  background-color: var(--color-accent);
-  color: var(--color-paper);
-  padding-block: clamp(56px, 7vw, 96px);
-}
-
 @keyframes art-pulse {
   to {
     stroke-dashoffset: -142;
@@ -1653,19 +1507,6 @@ html[lang="fa"] .service-row__title {
   border-color: var(--color-accent);
 }
 
-/* ---------- ردیف خدمات: پاسخ لمسی ---------- */
-
-.service-row {
-  margin-inline: -14px;
-  padding-inline: 14px;
-  transition: background-color 200ms ease;
-}
-
-.service-row:hover,
-.service-row:focus-visible {
-  background-color: color-mix(in srgb, var(--color-ink) 6%, transparent);
-}
-
 .service-row:hover .service-logo,
 .service-row:focus-visible .service-logo {
   transform: scale(1.06);
@@ -1687,18 +1528,6 @@ html[lang="fa"] .service-row__title {
 .service-row:hover .service-logo *,
 .service-row:focus-visible .service-logo * {
   animation-play-state: running;
-}
-
-/* ---------- شکست خط بهتر در دو زبان ---------- */
-
-h1,
-h2,
-h3,
-.h2,
-.page-title,
-.hero-title,
-.statement {
-  text-wrap: balance;
 }
 
 p,
@@ -1776,17 +1605,6 @@ html[lang="fa"] .prose-temakar {
     color: #000;
     text-decoration: underline;
   }
-}
-
-
-/* ---------- مسیر تأمین: صحنهٔ واسطه ---------- */
-
-.sourcing {
-  overflow: clip;
-}
-
-.route {
-  margin: 48px 0 0;
 }
 
 
@@ -1903,10 +1721,6 @@ html[lang="fa"] .prose-temakar {
   font-size: calc(var(--t-small) * 0.9);
 }
 
-.question-band {
-  padding-block: clamp(36px, 4.2vw, 60px);
-}
-
 .site-footer {
   padding-block: clamp(28px, 3.4vw, 46px) 18px;
 }
@@ -1998,17 +1812,6 @@ html[lang="fa"] .prose-temakar {
   to {
     transform: translate3d(-50%, 0, 0);
   }
-}
-
-@media (max-width: 720px) {
-
-
-
-
-
-
-
-
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2791,24 +2594,6 @@ html[data-theme="dark"] .partners__item:hover img {
   margin-inline: calc(50% - 50vw);
 }
 
-/* سطوح تیره در تم تیره هم روشن می‌مانند تا متن روی navy خوانا باشد */
-html[data-theme="dark"] .page-media__panel,
-html[data-theme="dark"] .panel--navy,
-html[data-theme="dark"] .panel--blue {
-  --color-paper: #e8edf2;
-  --color-paper-2: #dde4eb;
-  --color-ink: #0c1a26;
-  --color-ink-2: #2b3b49;
-  --color-ink-3: #55697a;
-  --color-line: #c6d1db;
-  --color-accent: #8fc4ea;
-  color: #e8edf2;
-}
-
-.footer-map--link {
-  margin-block-start: 16px;
-}
-
 .footer-map__link {
   display: inline-flex;
   align-items: center;
@@ -3017,31 +2802,6 @@ html[data-theme="dark"] .panel--blue {
   gap: clamp(14px, 1.6vw, 22px);
   padding-block: clamp(12px, 1.5vw, 18px);
   justify-content: flex-start;
-}
-
-.service-row__avatar {
-  flex: 0 0 auto;
-  display: block;
-  width: clamp(52px, 5vw, 68px);
-  height: clamp(52px, 5vw, 68px);
-  border-radius: 50%;
-  overflow: hidden;
-  background-color: var(--color-paper-2);
-}
-
-.service-row__avatar img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.service-row__avatar-dot {
-  display: block;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(circle at 35% 35%, var(--color-accent), var(--color-navy));
-  opacity: 0.35;
 }
 
 .panel--services .service-row__title {
@@ -3323,35 +3083,6 @@ html[lang="fa"] .service-card__title {
   }
 }
 
-/* ---------- گالری عکس خدمت ---------- */
-
-.gallery-grid {
-  display: grid;
-  gap: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  margin-top: 24px;
-}
-
-.gallery-item {
-  margin: 0;
-  overflow: hidden;
-  border-radius: 12px;
-  background-color: var(--color-paper-2);
-}
-
-.gallery-item img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.gallery-item figcaption {
-  padding: 10px 14px;
-  font-size: var(--t-small);
-  color: var(--color-ink-2);
-}
-
 .service-contact {
   background-color: var(--color-paper);
   padding-block: clamp(28px, 3.6vw, 56px) 0;
@@ -3364,48 +3095,6 @@ html[lang="fa"] .service-card__title {
     grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
     gap: clamp(40px, 5vw, 80px);
   }
-}
-
-.detail-section {
-  display: grid;
-  gap: 24px;
-  align-items: start;
-  padding-block: clamp(20px, 2.5vw, 36px);
-}
-
-@media (min-width: 900px) {
-  .detail-section {
-    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: clamp(30px, 3.5vw, 56px);
-  }
-
-  html[dir="rtl"] .detail-section .detail-photo {
-    order: -1;
-  }
-}
-
-.detail-photo {
-  margin: 0;
-  border-radius: 10px;
-  overflow: hidden;
-  background-color: var(--color-paper-2);
-}
-
-.detail-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.detail-photo figcaption {
-  padding: 10px 14px;
-  font-size: 0.82rem;
-  color: var(--color-ink-2);
-}
-
-.detail-action {
-  margin-block-start: 24px;
 }
 
 @media (max-width: 899px) {
@@ -3588,28 +3277,6 @@ html[data-theme="dark"] .menu-group { background: rgba(232, 237, 242, 0.06); bor
 html[data-theme="dark"] .menu-group__label, html[data-theme="dark"] .menu-group .menu-group__link { color: #b8c4d0; }
 html[data-theme="dark"] .menu-group .menu-group__link[aria-current="page"] { color: #6fb1e0; }
 html[data-theme="dark"] .mobile-menu .menu-toggle, html[data-theme="dark"] .mobile-menu .wordmark { color: #e9eef4; }
-
-/* ---------- عکس درون متن خدمت ---------- */
-
-.inline-photo {
-  margin: 24px 0;
-  border-radius: 10px;
-  overflow: hidden;
-  background-color: var(--color-paper-2);
-}
-
-.inline-photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-}
-
-.inline-photo figcaption {
-  padding: 10px 14px;
-  font-size: 0.82rem;
-  color: var(--color-ink-2);
-}
 
 .prose-temakar img {
   display: block;
